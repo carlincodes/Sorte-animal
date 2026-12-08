@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Entrega de uma publicação entre brokers</title>
+  <desc id="desc">O Broker B encaminhou uma publicação ao Broker A, que a entregou uma vez ao assinante local.</desc>
+  <rect width="900" height="560" rx="22" fill="#f7f8fc"/><rect x="28" y="28" width="844" height="504" rx="18" fill="#fff" stroke="#e4e7ec"/>
+  <text x="68" y="88" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#101828">Entrega entre os dois brokers</text>
+  <text x="68" y="122" font-family="Arial,sans-serif" font-size="15" fill="#667085">Um assinante em A recebe a publicação enviada pelo publicador conectado a B</text>
+  <rect x="75" y="218" width="170" height="104" rx="14" fill="#eff8ff" stroke="#84caff"/><text x="160" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#175cd3">Publicador</text><text x="160" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#344054">envia 1 mensagem</text>
+  <rect x="340" y="218" width="170" height="104" rx="14" fill="#f2f4ff" stroke="#bdb4fe"/><text x="425" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#4f46e5">Broker B</text><text x="425" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#344054">encaminha 1</text>
+  <rect x="600" y="218" width="170" height="104" rx="14" fill="#ecfdf3" stroke="#6ce9a6"/><text x="685" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#027a48">Broker A</text><text x="685" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#344054">entrega 1 cópia</text>
+  <line x1="245" y1="270" x2="330" y2="270" stroke="#667085" stroke-width="3"/><polygon points="330,270 318,263 318,277" fill="#667085"/>
+  <line x1="510" y1="270" x2="590" y2="270" stroke="#667085" stroke-width="3"/><polygon points="590,270 578,263 578,277" fill="#667085"/>
+  <rect x="600" y="370" width="170" height="68" rx="12" fill="#ecfdf3" stroke="#6ce9a6"/><text x="685" y="411" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#027a48">Assinante em A: 1</text>
+  <line x1="685" y1="322" x2="685" y2="360" stroke="#12b76a" stroke-width="3"/><polygon points="685,360 678,348 692,348" fill="#12b76a"/>
+  <text x="68" y="482" font-family="Arial,sans-serif" font-size="13" fill="#667085">O broker receptor marca que a mensagem veio do par para não encaminhá-la de volta.</text>
+</svg>

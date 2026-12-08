@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Regras de publicação sem espaço ou sem destinatário</title>
+  <desc id="desc">O teste verifica três decisões da função: tópico inexistente, tópico sem inscritos e fila cheia. A publicação real em lab/vazio foi descartada por não haver inscritos.</desc>
+  <rect width="900" height="560" rx="22" fill="#f7f8fc"/><rect x="28" y="28" width="844" height="504" rx="18" fill="#fff" stroke="#e4e7ec"/>
+  <text x="68" y="88" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#101828">Decisões do broker ao publicar</text>
+  <text x="68" y="122" font-family="Arial,sans-serif" font-size="15" fill="#667085">Três regras verificadas e uma publicação real no tópico lab/vazio</text>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#344054">
+    <text x="80" y="208">Tópico inexistente</text><text x="80" y="276">Sem inscritos</text><text x="80" y="344">Fila cheia</text>
+  </g>
+  <g>
+    <rect x="300" y="180" width="500" height="40" rx="9" fill="#f2f4f7"/><rect x="300" y="180" width="500" height="40" rx="9" fill="#d0d5dd"/>
+    <rect x="300" y="248" width="500" height="40" rx="9" fill="#f2f4f7"/><rect x="300" y="248" width="500" height="40" rx="9" fill="#fdb022"/>
+    <rect x="300" y="316" width="500" height="40" rx="9" fill="#f2f4f7"/><rect x="300" y="316" width="500" height="40" rx="9" fill="#f04438"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700">
+    <text x="814" y="206" fill="#475467">erro</text><text x="814" y="274" fill="#b54708">descarta</text><text x="814" y="342" fill="#b42318">rejeita</text>
+  </g>
+  <rect x="68" y="392" width="764" height="94" rx="12" fill="#fffaeb"/>
+  <text x="90" y="422" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#b54708">Resultado observado</text>
+  <text x="90" y="448" font-family="Arial,sans-serif" font-size="14" fill="#344054">A publicação real em lab/vazio foi descartada e o publicador recebeu</text>
+  <text x="90" y="470" font-family="Arial,sans-serif" font-size="14" fill="#344054">discarded_no_subscribers. As outras duas regras são verificadas pela função de decisão.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Resultado do teste de fila cheia</title>
+  <desc id="desc">Das seis publicações em rajada, uma foi aceita e entregue e cinco foram rejeitadas com fila cheia.</desc>
+  <rect width="900" height="560" rx="22" fill="#f7f8fc"/>
+  <rect x="28" y="28" width="844" height="504" rx="18" fill="#ffffff" stroke="#e4e7ec"/>
+  <text x="68" y="88" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#101828">Rajada: comportamento da fila limitada</text>
+  <text x="68" y="122" font-family="Arial, sans-serif" font-size="15" fill="#667085">6 publicações tentadas · fila do cliente limitada a 1 · atraso artificial de 400 ms</text>
+  <text x="68" y="177" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#475467">Quantidade de publicações</text>
+  <g stroke="#eaecf0" stroke-width="1">
+    <line x1="290" y1="210" x2="290" y2="374"/><line x1="370" y1="210" x2="370" y2="374"/>
+    <line x1="450" y1="210" x2="450" y2="374"/><line x1="530" y1="210" x2="530" y2="374"/>
+    <line x1="610" y1="210" x2="610" y2="374"/><line x1="690" y1="210" x2="690" y2="374"/>
+    <line x1="770" y1="210" x2="770" y2="374"/>
+  </g>
+  <text x="78" y="258" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#344054">Aceita e entregue</text>
+  <text x="78" y="330" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#344054">Rejeitada: fila cheia</text>
+  <rect x="290" y="226" width="80" height="42" rx="8" fill="#13b8a6"/>
+  <rect x="290" y="298" width="400" height="42" rx="8" fill="#f04438"/>
+  <text x="386" y="254" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f766e">1</text>
+  <text x="706" y="326" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#b42318">5</text>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#667085" text-anchor="middle">
+    <text x="290" y="397">0</text><text x="370" y="397">1</text><text x="450" y="397">2</text><text x="530" y="397">3</text><text x="610" y="397">4</text><text x="690" y="397">5</text><text x="770" y="397">6</text>
+  </g>
+  <line x1="290" y1="374" x2="770" y2="374" stroke="#98a2b3"/>
+  <rect x="68" y="432" width="764" height="60" rx="12" fill="#fffaeb"/>
+  <text x="90" y="458" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#b54708">Interpretação</text>
+  <text x="90" y="480" font-family="Arial, sans-serif" font-size="14" fill="#344054">O broker aceitou uma mensagem e rejeitou as demais com erro explícito; não as guardou para depois.</text>
+  <text x="68" y="516" font-family="Arial, sans-serif" font-size="12" fill="#667085">Resultado observado nos logs desta execução. Atraso artificial simula um consumidor lento.</text>
+</svg>

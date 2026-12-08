@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Resultado do teste de duplicata</title>
+  <desc id="desc">Duas publicações com o mesmo identificador: a primeira foi aceita, a segunda reconhecida como duplicata, e houve uma entrega.</desc>
+  <rect width="900" height="560" rx="22" fill="#f7f8fc"/><rect x="28" y="28" width="844" height="504" rx="18" fill="#fff" stroke="#e4e7ec"/>
+  <text x="68" y="88" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#101828">Deduplicação pelo mesmo ID</text>
+  <text x="68" y="122" font-family="Arial,sans-serif" font-size="15" fill="#667085">O teste envia duas vezes a mesma publicação e compara as respostas</text>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#344054"><text x="90" y="218">1ª tentativa</text><text x="90" y="292">2ª tentativa</text><text x="90" y="366">Entregas ao assinante</text></g>
+  <rect x="260" y="188" width="470" height="42" rx="9" fill="#13b8a6"/><text x="280" y="216" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">accepted</text>
+  <rect x="260" y="262" width="470" height="42" rx="9" fill="#fdb022"/><text x="280" y="290" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#7a2e0e">duplicate</text>
+  <rect x="260" y="336" width="235" height="42" rx="9" fill="#635bff"/><text x="510" y="364" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#4f46e5">1 entrega</text>
+  <rect x="68" y="416" width="764" height="72" rx="12" fill="#f2f4ff"/>
+  <text x="90" y="446" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#3538cd">Conclusão</text>
+  <text x="90" y="470" font-family="Arial,sans-serif" font-size="14" fill="#344054">O broker reconheceu o ID repetido e não produziu uma segunda entrega.</text>
+  <text x="68" y="516" font-family="Arial,sans-serif" font-size="12" fill="#667085">O ID usado pela bateria é fixo para o teste; os IDs normais são gerados pela biblioteca.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Ciclo de vida dinâmico do tópico</title>
+  <desc id="desc">O cliente cria um tópico, exclui-o e depois recebe erro ao tentar publicar nele.</desc>
+  <rect width="900" height="560" rx="22" fill="#f7f8fc"/><rect x="28" y="28" width="844" height="504" rx="18" fill="#fff" stroke="#e4e7ec"/>
+  <text x="68" y="88" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#101828">Ciclo de vida de um tópico</text>
+  <text x="68" y="122" font-family="Arial,sans-serif" font-size="15" fill="#667085">O tópico lab/cruzado é criado e removido durante a execução</text>
+  <line x1="170" y1="250" x2="730" y2="250" stroke="#d0d5dd" stroke-width="6"/>
+  <circle cx="190" cy="250" r="18" fill="#12b76a"/><circle cx="450" cy="250" r="18" fill="#f04438"/><circle cx="710" cy="250" r="18" fill="#f79009"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle"><text x="190" y="198" font-size="16" font-weight="700" fill="#027a48">create_topic</text><text x="190" y="296" font-size="14" fill="#344054">created</text><text x="450" y="198" font-size="16" font-weight="700" fill="#b42318">delete_topic</text><text x="450" y="296" font-size="14" fill="#344054">deleted</text><text x="710" y="198" font-size="16" font-weight="700" fill="#b54708">publish</text><text x="710" y="296" font-size="14" fill="#344054">topico_inexistente</text></g>
+  <rect x="68" y="366" width="764" height="100" rx="12" fill="#f9fafb" stroke="#eaecf0"/>
+  <text x="90" y="399" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#344054">O que demonstra</text>
+  <text x="90" y="426" font-family="Arial,sans-serif" font-size="14" fill="#475467">A aplicação pode criar tópicos em execução. Depois da exclusão, o broker registra</text>
+  <text x="90" y="449" font-family="Arial,sans-serif" font-size="14" fill="#475467">a remoção e rejeita novas publicações naquele tópico.</text>
+</svg>
